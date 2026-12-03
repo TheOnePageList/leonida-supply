@@ -1,0 +1,598 @@
+{
+  "brand": {
+    "name": "Leonida Supply",
+    "nameUpper": "LEONIDA SUPPLY",
+    "monogram": "L",
+    "subtitle": "VICE CITY",
+    "tagline": "Welcome back to Vice City",
+    "location": "Cape Town • Ships Nationwide",
+    "footerLine": "Fan-made • Not affiliated with Rockstar Games",
+    "year": 2026
+  },
+  "meta": {
+    "title": "Leonida Supply — GTA 6 Replica Goods",
+    "description": "Tees, city wallpapers & props inspired by Leonida. Fan-made replica goods. Order on WhatsApp."
+  },
+  "theme": {
+    "accentDark": "#FF2E88",
+    "accentLight": "#D40078",
+    "defaultMode": "dark"
+  },
+  "links": {
+    "instagram": "https://www.instagram.com/beautynails",
+    "facebook": "https://www.facebook.com/YOUR-FACEBOOK-PAGE",
+    "whatsappNumber": "27658812914",
+    "whatsappGreeting": "Hi Beautifully Bliss! I want to book an appointment.",
+    "priceList": "https://drive.google.com/file/d/YOUR-PRICE-LIST-PDF-ID/view?usp=sharing",
+    "gallery": "https://drive.google.com/drive/folders/YOUR-GALLERY-FOLDER-ID/view?usp=sharing"
+  },
+  "contact": {
+    "heading": "Order on WhatsApp",
+    "text": "Send a message with the item you want and we'll confirm stock, size and delivery.",
+    "hours": "",
+    "address": "Cape Town • Ships Nationwide"
+  },
+  "sections": {
+    "servicesTitle": "The Drop"
+  },
+  "hero": {
+    "taglines": [
+      "Welcome back to Vice City",
+      "Replica goods from Leonida",
+      "Neon nights. Bold fits. Real props.",
+      "Order today, flex tomorrow"
+    ],
+    "slides": [
+      {
+        "image": "slide-gta-1.jpg",
+        "alt": "Neon Vice City skyline at night"
+      },
+      {
+        "image": "slide-gta-2.jpg",
+        "alt": "Lucia and Jason under a neon sunset"
+      },
+      {
+        "image": "slide-gta-3.jpg",
+        "alt": "Neon flamingo sign"
+      },
+      {
+        "image": "slide-gta-4.jpg",
+        "alt": "City wallpapers, every corner of Leonida"
+      },
+      {
+        "image": "slide-gta-5.jpg",
+        "alt": "Next Day Delivery"
+      }
+    ]
+  },
+  "categories": [
+    {
+      "key": "tees",
+      "label": "T-Shirts",
+      "color": "#FF2E88"
+    },
+    {
+      "key": "wallpapers",
+      "label": "City Wallpapers",
+      "color": "#00E5FF"
+    },
+    {
+      "key": "props",
+      "label": "Props",
+      "color": "#FF9E00"
+    }
+  ],
+  "services": [
+    {
+      "title": "Lucia — Sunset Run Tee",
+      "category": "tees",
+      "price": "550",
+      "duration": "Ships in 24h",
+      "image": "tee-lucia-sunset.jpg",
+      "desc": "Lucia, golden hour, engine warm. The tee that opens every story.",
+      "options": [],
+      "includes": [
+        "Sizes S–XXL",
+        "100% cotton",
+        "Front + back print"
+      ],
+      "wa": "Hi Leonida Supply! I want to order the Lucia Sunset Run Tee.",
+      "priceType": "fixed",
+      "disclaimer": "Fan-made replica. Ships in 24h. Framing + Next Day Delivery available at checkout."
+    },
+    {
+      "title": "Jason — Dock at Dusk Tee",
+      "category": "tees",
+      "price": "550",
+      "duration": "Ships in 24h",
+      "image": "tee-jason-dock.jpg",
+      "desc": "Jason watching the Keys go dark. Quiet, heavy, ready.",
+      "options": [],
+      "includes": [
+        "Sizes S–XXL",
+        "100% cotton",
+        "Front + back print"
+      ],
+      "wa": "Hi Leonida Supply! I want to order the Jason Dock at Dusk Tee.",
+      "priceType": "fixed",
+      "disclaimer": "Fan-made replica. Ships in 24h. Framing + Next Day Delivery available at checkout."
+    },
+    {
+      "title": "Lucia & Jason — Neon Duo Tee",
+      "category": "tees",
+      "price": "600",
+      "duration": "Ships in 24h",
+      "image": "tee-duo-neon.jpg",
+      "desc": "The duo that runs Leonida, back to back under the neon.",
+      "options": [],
+      "includes": [
+        "Sizes S–XXL",
+        "100% cotton",
+        "Front + back print"
+      ],
+      "wa": "Hi Leonida Supply! I want to order the Lucia & Jason Neon Duo Tee.",
+      "priceType": "fixed",
+      "disclaimer": "Fan-made replica. Ships in 24h. Framing + Next Day Delivery available at checkout."
+    },
+    {
+      "title": "Jason — Mud Club Tee",
+      "category": "tees",
+      "price": "480",
+      "duration": "Ships in 24h",
+      "image": "tee-mud-club.jpg",
+      "desc": "Swamp mud, truck fumes and a bad idea. The Mud Club uniform.",
+      "options": [],
+      "includes": [
+        "Sizes S–XXL",
+        "100% cotton",
+        "Front + back print"
+      ],
+      "wa": "Hi Leonida Supply! I want to order the Jason Mud Club Tee.",
+      "priceType": "fixed",
+      "disclaimer": "Fan-made replica. Ships in 24h. Framing + Next Day Delivery available at checkout."
+    },
+    {
+      "title": "Lucia — LC Badge Tee",
+      "category": "tees",
+      "price": "520",
+      "duration": "Ships in 24h",
+      "image": "tee-lc-badge.jpg",
+      "desc": "The LC badge, worn like a warning. Clean, bold, unmistakable.",
+      "options": [],
+      "includes": [
+        "Sizes S–XXL",
+        "100% cotton",
+        "Front + back print"
+      ],
+      "wa": "Hi Leonida Supply! I want to order the Lucia LC Badge Tee.",
+      "priceType": "fixed",
+      "disclaimer": "Fan-made replica. Ships in 24h. Framing + Next Day Delivery available at checkout."
+    },
+    {
+      "title": "Vice City — Neon Palms Tee",
+      "category": "tees",
+      "price": "450",
+      "duration": "Ships in 24h",
+      "image": "tee-neon-palms.jpg",
+      "desc": "Palms, sunset, static. The classic Vice City postcard, wearable.",
+      "options": [],
+      "includes": [
+        "Sizes S–XXL",
+        "100% cotton",
+        "Front + back print"
+      ],
+      "wa": "Hi Leonida Supply! I want to order the Vice City Neon Palms Tee.",
+      "priceType": "fixed",
+      "disclaimer": "Fan-made replica. Ships in 24h. Framing + Next Day Delivery available at checkout."
+    },
+    {
+      "title": "Boardwalk at Sunset Wallpaper",
+      "category": "wallpapers",
+      "price": "450",
+      "duration": "Ships in 24h",
+      "image": "wall-boardwalk.jpg",
+      "desc": "The boardwalk doing its golden-hour thing. Palms, ocean, pink sky.",
+      "options": [],
+      "includes": [
+        "High-res digital file",
+        "Phone + desktop sizes",
+        "Instant download link"
+      ],
+      "wa": "Hi Leonida Supply! I want to order the Boardwalk at Sunset Wallpaper.",
+      "priceType": "fixed",
+      "disclaimer": "Fan-made replica. Ships in 24h. Framing + Next Day Delivery available at checkout."
+    },
+    {
+      "title": "Leonida Keys Sunset Wallpaper",
+      "category": "wallpapers",
+      "price": "480",
+      "duration": "Ships in 24h",
+      "image": "wall-keys-sunset.jpg",
+      "desc": "Still water, low sun, the Keys going quiet.",
+      "options": [],
+      "includes": [
+        "High-res digital file",
+        "Phone + desktop sizes",
+        "Instant download link"
+      ],
+      "wa": "Hi Leonida Supply! I want to order the Leonida Keys Sunset Wallpaper.",
+      "priceType": "fixed",
+      "disclaimer": "Fan-made replica. Ships in 24h. Framing + Next Day Delivery available at checkout."
+    },
+    {
+      "title": "Ocean Drive at Night Wallpaper",
+      "category": "wallpapers",
+      "price": "500",
+      "duration": "Ships in 24h",
+      "image": "wall-ocean-drive.jpg",
+      "desc": "Art deco, neon and wet tar. Ocean Drive after dark.",
+      "options": [],
+      "includes": [
+        "High-res digital file",
+        "Phone + desktop sizes",
+        "Instant download link"
+      ],
+      "wa": "Hi Leonida Supply! I want to order the Ocean Drive at Night Wallpaper.",
+      "priceType": "fixed",
+      "disclaimer": "Fan-made replica. Ships in 24h. Framing + Next Day Delivery available at checkout."
+    },
+    {
+      "title": "Grassrivers Swamp Wallpaper",
+      "category": "wallpapers",
+      "price": "420",
+      "duration": "Ships in 24h",
+      "image": "wall-swamp.jpg",
+      "desc": "Airboats, gators and a sky on fire. The swamp, beautiful.",
+      "options": [],
+      "includes": [
+        "High-res digital file",
+        "Phone + desktop sizes",
+        "Instant download link"
+      ],
+      "wa": "Hi Leonida Supply! I want to order the Grassrivers Swamp Wallpaper.",
+      "priceType": "fixed",
+      "disclaimer": "Fan-made replica. Ships in 24h. Framing + Next Day Delivery available at checkout."
+    },
+    {
+      "title": "Port Gellhorn Docks Wallpaper",
+      "category": "wallpapers",
+      "price": "460",
+      "duration": "Ships in 24h",
+      "image": "wall-dockyard.jpg",
+      "desc": "Cranes, containers and haze. The working side of Leonida.",
+      "options": [],
+      "includes": [
+        "High-res digital file",
+        "Phone + desktop sizes",
+        "Instant download link"
+      ],
+      "wa": "Hi Leonida Supply! I want to order the Port Gellhorn Docks Wallpaper.",
+      "priceType": "fixed",
+      "disclaimer": "Fan-made replica. Ships in 24h. Framing + Next Day Delivery available at checkout."
+    },
+    {
+      "title": "Mount Kalinin Overlook Wallpaper",
+      "category": "wallpapers",
+      "price": "520",
+      "duration": "Ships in 24h",
+      "image": "wall-overlook.jpg",
+      "desc": "The whole city blinking below you. The best view in Leonida.",
+      "options": [],
+      "includes": [
+        "High-res digital file",
+        "Phone + desktop sizes",
+        "Instant download link"
+      ],
+      "wa": "Hi Leonida Supply! I want to order the Mount Kalinin Overlook Wallpaper.",
+      "priceType": "fixed",
+      "disclaimer": "Fan-made replica. Ships in 24h. Framing + Next Day Delivery available at checkout."
+    },
+    {
+      "title": "Neon Flamingo Sign",
+      "category": "props",
+      "price": "680",
+      "duration": "Ships in 24h",
+      "image": "prop-flamingo-sign.jpg",
+      "desc": "The pink flamingo, glowing. The piece every shelf needs.",
+      "options": [],
+      "includes": [
+        "USB-powered",
+        "Wall-mount kit included",
+        "Approx. 40cm tall"
+      ],
+      "wa": "Hi Leonida Supply! I want to order the Neon Flamingo Sign.",
+      "priceType": "fixed",
+      "disclaimer": "Fan-made replica. Ships in 24h. Framing + Next Day Delivery available at checkout."
+    },
+    {
+      "title": "Palm Cap",
+      "category": "props",
+      "price": "450",
+      "duration": "Ships in 24h",
+      "image": "prop-palm-cap.jpg",
+      "desc": "The black cap with the palm stitch. Low-key Leonida.",
+      "options": [],
+      "includes": [
+        "Adjustable fit",
+        "Embroidered palm"
+      ],
+      "wa": "Hi Leonida Supply! I want to order the Palm Cap.",
+      "priceType": "fixed",
+      "disclaimer": "Fan-made replica. Ships in 24h. Framing + Next Day Delivery available at checkout."
+    },
+    {
+      "title": "Leonida Plate",
+      "category": "props",
+      "price": "420",
+      "duration": "Ships in 24h",
+      "image": "prop-plate.jpg",
+      "desc": "A plate straight off a Vice City bumper. Metal, embossed, heavy.",
+      "options": [],
+      "includes": [
+        "Metal, embossed",
+        "Wall-mount holes"
+      ],
+      "wa": "Hi Leonida Supply! I want to order the Leonida Plate.",
+      "priceType": "fixed",
+      "disclaimer": "Fan-made replica. Ships in 24h. Framing + Next Day Delivery available at checkout."
+    },
+    {
+      "title": "Leonida Snow Globe",
+      "category": "props",
+      "price": "480",
+      "duration": "Ships in 24h",
+      "image": "prop-snow-globe.jpg",
+      "desc": "The whole city in a globe. Shake it and watch the neon fall.",
+      "options": [],
+      "includes": [
+        "Glass globe",
+        "Neon city inside"
+      ],
+      "wa": "Hi Leonida Supply! I want to order the Leonida Snow Globe.",
+      "priceType": "fixed",
+      "disclaimer": "Fan-made replica. Ships in 24h. Framing + Next Day Delivery available at checkout."
+    },
+    {
+      "title": "Wanted Poster Set",
+      "category": "props",
+      "price": "400",
+      "duration": "Ships in 24h",
+      "image": "prop-wanted.jpg",
+      "desc": "Four faces, four stories. Aged paper, pinned up like the real thing.",
+      "options": [],
+      "includes": [
+        "Set of 4 posters",
+        "Aged-paper finish"
+      ],
+      "wa": "Hi Leonida Supply! I want to order the Wanted Poster Set.",
+      "priceType": "fixed",
+      "disclaimer": "Fan-made replica. Ships in 24h. Framing + Next Day Delivery available at checkout."
+    },
+    {
+      "title": "Flamingo Desk Lamp",
+      "category": "props",
+      "price": "650",
+      "duration": "Ships in 24h",
+      "image": "prop-flamingo-lamp.jpg",
+      "desc": "The flamingo, but make it a lamp. Pink light, all night.",
+      "options": [],
+      "includes": [
+        "USB-powered",
+        "Warm pink glow"
+      ],
+      "wa": "Hi Leonida Supply! I want to order the Flamingo Desk Lamp.",
+      "priceType": "fixed",
+      "disclaimer": "Fan-made replica. Ships in 24h. Framing + Next Day Delivery available at checkout."
+    }
+  ],
+  "pricing": {
+    "currencySymbol": "R",
+    "currencyCode": "ZAR",
+    "priceNote": "Fan-made replica goods • Next Day Delivery R100"
+  },
+  "booking": {
+    "depositAmount": "",
+    "depositNote": ""
+  },
+  "contactLinks": {
+    "style": "words",
+    "links": [
+      {
+        "id": "whatsapp",
+        "enabled": true
+      },
+      {
+        "id": "instagram",
+        "enabled": true
+      },
+      {
+        "id": "facebook",
+        "enabled": true
+      },
+      {
+        "id": "pricelist",
+        "enabled": true
+      },
+      {
+        "id": "gallery",
+        "enabled": true
+      },
+      {
+        "id": "tiktok",
+        "enabled": false
+      },
+      {
+        "id": "phone",
+        "enabled": false
+      },
+      {
+        "id": "email",
+        "enabled": false
+      },
+      {
+        "id": "location",
+        "enabled": false
+      },
+      {
+        "id": "website",
+        "enabled": false
+      }
+    ]
+  },
+  "addons": [
+    {
+      "id": "next-day",
+      "label": "Next Day Delivery",
+      "price": 100,
+      "desc": "Order before 2pm and it's at your door tomorrow"
+    },
+    {
+      "id": "framed",
+      "label": "Framed in glass case",
+      "price": 250,
+      "desc": "Your piece, framed in a glass case — displayed like a trophy"
+    }
+  ],
+  "disclaimer": "Fan-made replica goods inspired by Leonida. Not affiliated with or endorsed by Rockstar Games. Orders ship via WhatsApp — Next Day Delivery R100, Framed in Glass Case R250.",
+  "banking": {
+    "enabled": false,
+    "bankName": "",
+    "accountName": "",
+    "payshapNumber": "",
+    "accountNumber": "",
+    "branchCode": "",
+    "promo": "Pay in seconds with PayShap — no waiting, no delays. Your booking is secured the moment your payment lands."
+  },
+  "design": {
+    "headingFont": "Anton",
+    "bodyFont": "Manrope",
+    "colors": {
+      "dark": {
+        "bg": "#0D0221",
+        "fg": "#F5F3FF",
+        "muted": "#B8A8D9",
+        "line": "#2D1B4E",
+        "hover": "#1E0B3D",
+        "chip": "#1E0B3D",
+        "accent": "#FF2E88"
+      },
+      "light": {
+        "bg": "#FFF5F7",
+        "fg": "#1A0B2E",
+        "muted": "#5C4A6E",
+        "line": "#F3D9E2",
+        "hover": "#FDEEF4",
+        "chip": "#FDEEF4",
+        "accent": "#D40078"
+      }
+    }
+  },
+  "fontLibrary": {
+    "headings": [
+      "Marcellus",
+      "Playfair Display",
+      "Cormorant Garamond",
+      "Cinzel",
+      "Italiana",
+      "Libre Baskerville",
+      "DM Serif Display",
+      "Fraunces",
+      "Tenor Sans",
+      "Prata",
+      "Abril Fatface",
+      "Bodoni Moda",
+      "Great Vibes",
+      "Allura",
+      "Dancing Script",
+      "Parisienne",
+      "Alex Brush",
+      "Sacramento",
+      "Pinyon Script",
+      "Caveat",
+      "Tangerine",
+      "Anton",
+      "Bebas Neue"
+    ],
+    "body": [
+      "Jost",
+      "Inter",
+      "Montserrat",
+      "Poppins",
+      "Lora",
+      "Manrope",
+      "Outfit",
+      "Work Sans",
+      "Nunito Sans",
+      "Karla",
+      "DM Sans",
+      "Source Sans 3"
+    ],
+    "pairings": [
+      {
+        "name": "Current — Classic",
+        "heading": "Marcellus",
+        "body": "Jost"
+      },
+      {
+        "name": "Luxe — soft serif",
+        "heading": "Cormorant Garamond",
+        "body": "Jost"
+      },
+      {
+        "name": "Editorial — high fashion",
+        "heading": "Bodoni Moda",
+        "body": "Manrope"
+      },
+      {
+        "name": "Modern — characterful",
+        "heading": "Fraunces",
+        "body": "Work Sans"
+      },
+      {
+        "name": "Bold — statement",
+        "heading": "Abril Fatface",
+        "body": "Inter"
+      },
+      {
+        "name": "Minimal — clean",
+        "heading": "Tenor Sans",
+        "body": "Outfit"
+      },
+      {
+        "name": "Glamour — script",
+        "heading": "Allura",
+        "body": "Jost"
+      },
+      {
+        "name": "Handwritten — casual",
+        "heading": "Caveat",
+        "body": "Manrope"
+      },
+      {
+        "name": "Vice City — bold",
+        "heading": "Anton",
+        "body": "Manrope"
+      },
+      {
+        "name": "Neon — condensed",
+        "heading": "Bebas Neue",
+        "body": "Outfit"
+      }
+    ],
+    "note": "To change fonts, set design.headingFont and design.bodyFont to any names above — or any other Google Fonts name. Old short names (Playfair, Cormorant) still work."
+  },
+  "fontSizes": {
+    "brand": 20,
+    "hero": 28,
+    "sectionTitle": 22,
+    "cardTitle": 16,
+    "cardText": 13,
+    "cardMeta": 12,
+    "popupTitle": 24,
+    "popupText": 14,
+    "button": 14,
+    "smallPrint": 11,
+    "body": 14
+  },
+  "textSizes": {}
+}
